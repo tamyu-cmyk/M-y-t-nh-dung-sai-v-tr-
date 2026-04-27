@@ -1,0 +1,6 @@
+{
+  "name": "Máy Tính Dung Sai Vị Trí",
+  "description": "Ứng dụng tính toán dung sai vị trí (Position Tolerance) dựa trên độ lệch X và Y, tối ưu cho thiết bị di động.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
